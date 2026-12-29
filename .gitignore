@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local secrets and databases
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Local datasets and uploaded/generated images
+dataset/
+test/*
+!test/README.md
+!test/.gitkeep
+static/images/*
+!static/images/.gitkeep
+static/*.jpg
+static/*.jpeg
+static/*.JPG
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
